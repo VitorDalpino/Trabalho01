@@ -1,0 +1,33 @@
+{
+    "1": {
+        "etapa1": {
+            "nome": "Vitor ",
+            "cpf": "381.838.578-50",
+            "email": "vitordalpino7@gmail.com",
+            "telefone": "(14) 99607-4650",
+            "data_nascimento": "2005-07-23",
+            "rg": "55.923.439-9",
+            "estado_civil": "solteiro",
+            "sexo": "masculino"
+        },
+        "etapa2": {
+            "cep": "14096-630",
+            "endereco": "Rua Jos\u00e9 Pierri",
+            "numero": "95",
+            "complemento": "818",
+            "bairro": "Nova Ribeir\u00e2nia",
+            "cidade": "Ribeir\u00e3o Preto",
+            "estado": "SP",
+            "pais": "Brasil"
+        },
+        "etapa3": {
+            "curso1": "Ci\u00eancia da Computa\u00e7\u00e3o",
+            "curso2": "Administra\u00e7\u00e3o",
+            "curso3": "Engenharia Civil",
+            "periodo": "noturno",
+            "modalidade": "presencial",
+            "observacoes": ""
+        },
+        "ultima_atualizacao": "2025-09-30 15:10:55"
+    }
+}
